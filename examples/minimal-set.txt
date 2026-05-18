@@ -1,0 +1,36 @@
+ # YT_DJ_SET_V1
+name=Minimal DJ Set
+segment=180
+fade=18
+startOffset=45
+shuffle=false
+autoLevel=true
+targetLoudness=-14
+
+TRACK 1
+title=Track 1
+url=https://www.youtube.com/watch?v=XXXXXXXXXXX
+bpm=128
+pitch=auto
+start=00:45
+faderStart=03:45
+fade=18
+mixType=smooth
+volume=100
+cueH=00:45
+cueJ=03:45
+cueK=
+
+TRACK 2
+title=Track 2
+url=https://www.youtube.com/watch?v=YYYYYYYYYYY
+bpm=128
+pitch=auto
+start=00:45
+faderStart=03:45
+fade=18
+mixType=smooth
+volume=100
+cueH=00:45
+cueJ=03:45
+cueK=

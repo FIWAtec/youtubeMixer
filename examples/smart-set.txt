@@ -1,0 +1,54 @@
+# YT_DJ_SET_V1
+name=Smart DJ Set
+segment=180
+fade=18
+startOffset=45
+shuffle=false
+autoLevel=true
+targetLoudness=-14
+
+TRACK 1
+title=Track 1
+url=https://www.youtube.com/watch?v=XXXXXXXXXXX
+bpm=128
+pitch=auto
+start=00:45
+faderStart=03:45
+fade=24
+mixType=long
+volume=100
+instruments=kick,bass,synth,lead
+vocal=low
+energy=7
+drop=01:24
+juggleA=01:00
+juggleB=01:08
+juggleBeats=16
+loudness=-11
+gain=-2
+cueH=00:45
+cueJ=03:45
+cueK=01:24
+
+TRACK 2
+title=Track 2
+url=https://www.youtube.com/watch?v=YYYYYYYYYYY
+bpm=126
+pitch=auto
+start=00:40
+faderStart=03:40
+fade=18
+mixType=drop
+volume=100
+instruments=kick,bass,pluck,synth
+vocal=none
+energy=8
+drop=01:20
+juggleA=01:04
+juggleB=01:12
+juggleBeats=8
+loudness=-12
+gain=-1
+cueH=00:40
+cueJ=03:40
+cueK=01:20
